@@ -1,0 +1,3 @@
+kode,id_alat,nama_alat,penyewa,tgl_pinjam,tgl_kembali,denda,total,status
+SW-101,ALT-001,Tenda Dome 4 Orang,Budi Santoso,2026-12-20,2026-12-22,0.0,90000.0,DIKEMBALIKAN
+SW-102,ALT-002,Tas Carrier 60L,Siti Aminah,2026-12-25,2026-12-27,0.0,60000.0,DISEWA
