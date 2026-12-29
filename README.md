@@ -1,7 +1,5 @@
 # Sistem Manajemen Penyewaan Alat Outdoor & Camping
 
-Aplikasi desktop **Java Swing** untuk memenuhi **UAP Pemrograman Lanjut (Modul 1-6)**.
-
 ## Isi Proyek
 - `src/model/` — `AlatOutdoor.java`, `TransaksiSewa.java`
 - `src/repository/` — `CsvRepository.java` (persistensi `.csv` dengan konstanta header & `System.lineSeparator()`)
